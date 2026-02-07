@@ -1,0 +1,52 @@
+database:
+  host: 127.0.0.1
+  port: 3306
+  database: server
+  username: root
+  password: ""
+
+loot:
+  bronze:
+    spawn_delay: 10
+    item:
+      material: CLAY_BRICK
+      name: "&cБронза"
+  iron:
+    spawn_delay: 100
+    item:
+      material: IRON_INGOT
+      name: "&fЖелезо"
+  gold:
+    spawn_delay: 600
+    item:
+      material: GOLD_INGOT
+      name: "&eЗолото"
+
+items:
+  teleporter:
+    material: COMPASS
+    name: "Телепортер"
+  team_selector:
+    material: WOOL
+    name: "Выбор команды"
+  leave:
+    material: SLIME_BALL
+    name: "Выход из игры"
+
+shop:
+  sword:
+    price: "iron:2"
+    item:
+      material: STONE_SWORD
+      name: "Меч"
+  wool:
+    price: "bronze:1"
+    item:
+      material: WOOL
+      name: "Шерсть"
+      amount: 2
+  shears:
+    price: "bronze:10"
+    item:
+      material: SHEARS
+      name: "Ножницы"

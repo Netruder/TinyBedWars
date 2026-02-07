@@ -1,0 +1,18 @@
+name: TinyBedWars
+main: net.syfr.tinybedwars.plugin.TinyBedWars
+version: ${project.version}
+
+load: POSTWORLD
+
+author: syfr
+description: Упрощённая мини-игра на основе BedWars
+
+commands:
+  start:
+    usage: /start
+    description: Преждевременный запуск игры TinyBedWars
+    permission: tinybedwars.start
+  stats:
+    usage: /stats
+    description: Просмотр своей статистики TinyBedWars
+    permission: tinybedwars.stats
